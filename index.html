@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Solar System</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- star background -->
+  <div class="star-bg"></div>
+
+  <!-- shooting stars -->
+  <div class="shooting-stars">
+    <div class="shooting-star"></div>
+    <div class="shooting-star"></div>
+    <div class="shooting-star"></div>
+    <div class="shooting-star"></div>
+    <div class="shooting-star"></div>
+  </div>
+
+  <h1>Interactive Solar System</h1>
+
+  <div class="solar-system">
+    <div
+      class="sun"
+      data-planet="sun"
+      role="button"
+      tabindex="0"
+      aria-label="Sun — click for a fun fact"
+    ></div>
+
+    <div class="orbit" id="mercury-orbit">
+      <div class="planet mercury" id="mercury" data-planet="mercury" role="button" tabindex="0" aria-label="Mercury — click for a fun fact"></div>
+    </div>
+
+    <div class="orbit" id="venus-orbit">
+      <div class="planet venus" id="venus" data-planet="venus" role="button" tabindex="0" aria-label="Venus — click for a fun fact"></div>
+    </div>
+
+    <div class="orbit" id="earth-orbit">
+      <div class="planet earth" id="earth" data-planet="earth" role="button" tabindex="0" aria-label="Earth — click for a fun fact">
+        <div class="moon-orbit">
+          <div class="moon"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="orbit" id="mars-orbit">
+      <div class="planet mars" id="mars" data-planet="mars" role="button" tabindex="0" aria-label="Mars — click for a fun fact"></div>
+    </div>
+
+    <div class="orbit" id="jupiter-orbit">
+      <div class="planet jupiter" id="jupiter" data-planet="jupiter" role="button" tabindex="0" aria-label="Jupiter — click for a fun fact"></div>
+    </div>
+
+    <div class="orbit" id="saturn-orbit">
+      <div class="planet saturn" id="saturn" data-planet="saturn" role="button" tabindex="0" aria-label="Saturn — click for a fun fact">
+        <div class="rings"></div>
+      </div>
+    </div>
+
+    <div class="orbit" id="uranus-orbit">
+      <div class="planet uranus" id="uranus" data-planet="uranus" role="button" tabindex="0" aria-label="Uranus — click for a fun fact"></div>
+    </div>
+
+    <div class="orbit" id="neptune-orbit">
+      <div class="planet neptune" id="neptune" data-planet="neptune" role="button" tabindex="0" aria-label="Neptune — click for a fun fact"></div>
+    </div>
+  </div>
+
+  <div id="info-box" class="info-box hidden" role="dialog" aria-modal="false" aria-labelledby="planet-name">
+    <button type="button" class="info-box-close" id="info-box-close" aria-label="Close">&times;</button>
+    <h2 id="planet-name">Name</h2>
+    <p id="planet-fact">Fun fact will appear here.</p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
